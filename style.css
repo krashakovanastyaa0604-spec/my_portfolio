@@ -52,3 +52,8 @@ h1{font-size:clamp(58px,8vw,112px);line-height:.91;margin:0 0 27px}h1 em,h2 em{f
 .beauty-preview-nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #c5cbca;padding-bottom:9px}.beauty-preview-nav span{font:600 25px Georgia,serif;letter-spacing:-1px}.beauty-preview-nav small{font:8px 'Manrope';letter-spacing:1px}
 .beauty-preview-body{display:grid;grid-template-columns:1fr .75fr;gap:12px;align-items:center;flex:1;padding:13px 0}.beauty-preview-body>div:first-child{display:flex;flex-direction:column;gap:9px}.beauty-preview-body small{font:9px 'Manrope';letter-spacing:1px;color:#7a898e}.beauty-preview-body b{font:500 clamp(26px,4vw,43px)/.95 Georgia,serif;letter-spacing:-1px}.beauty-preview-body b i{font-weight:400;color:#87999e}.beauty-preview-body span{font:7px 'Manrope';letter-spacing:1px;color:#68777c}.beauty-preview-photo{height:170px;background:linear-gradient(145deg,rgba(43,57,65,.1),rgba(43,57,65,.15)),url('beauty/images/hero-spa.png') center/cover;background-color:#9ca9aa;filter:saturate(.55)}.beauty-preview-foot{font:8px 'Manrope';letter-spacing:1.5px;border-top:1px solid #c5cbca;padding-top:9px}.beauty-stamp{background:#6e8289;color:#fff}
 @media(max-width:650px){.coffee-preview,.beauty-preview{width:88%;height:250px;padding:14px}.coffee-cup{font-size:58px}.beauty-preview-body{grid-template-columns:1fr .7fr}.beauty-preview-photo{height:135px}.coffee-preview-title{font-size:43px}.beauty-preview-body b{font-size:30px}.project-card + .project-card{margin-top:16px}}
+
+
+/* Обложка проекта «Юля Краш — семейный фотограф» */
+.photographer-visual{padding:0;background:#182016}
+.photographer-visual img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block}
